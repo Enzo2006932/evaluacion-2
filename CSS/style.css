@@ -1,0 +1,189 @@
+/* Colores globales */
+:root {
+    --primary-color: #4f46e5;
+    --primary-hover: #4338ca;
+    --danger-color: #ef4444;
+    --danger-hover: #dc2626;
+    --success-color: #22c55e;
+    --success-bg: #f0fdf4;
+    --error-color: #f87171;
+    --error-bg: #fef2f2;
+    --text-color: #1f2937;
+    --border-color: #d1d5db;
+}
+
+/* Caja principal y fondo */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+    color: var(--text-color);
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 550px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Buscador y botón de filtrar alineados */
+.filtro {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px dashed var(--border-color);
+}
+
+.filtro input {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+#btnFiltrar {
+    width: auto;
+    padding: 0 20px;
+    background-color: #4b5563;
+    font-size: 14px;
+}
+
+#btnFiltrar:hover {
+    background-color: #374151;
+}
+
+/* Formulario e inputs */
+.campo {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #4b5563;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* Botón principal de enviar */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Alertas de error y validación */
+.error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.invalido {
+    border-color: var(--error-color);
+    background-color: var(--error-bg);
+}
+
+.invalido:focus {
+    box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.2);
+}
+
+.valido {
+    border-color: var(--success-color);
+    background-color: var(--success-bg);
+}
+
+/* Lista de usuarios y botón de eliminar */
+#divresultado {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+#divresultado h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #374151;
+}
+
+#resultado ul {
+    list-style: none;
+}
+
+.item-usuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.item-usuario:last-child {
+    border-bottom: none;
+}
+
+.item-usuario span {
+    font-size: 14px;
+    padding-right: 10px;
+    word-break: break-all;
+}
+
+.btn-eliminar {
+    width: auto;
+    padding: 6px 12px;
+    background-color: var(--danger-color);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.btn-eliminar:hover {
+    background-color: var(--danger-hover);
+}
